@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Turing Simulation",
+  "description": "A 3D Turing Test Dating Simulator where you chat with three low-poly cubic characters on a solstice sunset beach to identify the secret AI bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
